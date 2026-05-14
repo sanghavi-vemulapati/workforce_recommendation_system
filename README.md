@@ -466,9 +466,4 @@ streamlit run app/dashboard.py
 
 ## Questions? Issues?
 
-For feedback or issues, visit https://github.com/anthropics/claude-code/issues.
-
----
-
-**Author**: Data Scientist / ML Engineer  
-**Last Updated**: May 2026
+For feedback or issues, contact: sanghavi.vemulapati.97@gmail.com
